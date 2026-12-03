@@ -1,6 +1,6 @@
 # Smart Search - Featured Boost
 
-A small Joomla plugin that ranks **featured articles ahead of the others** in Smart Search results, while **keeping the relevance ranking**.
+A Joomla plugin that ranks **featured articles ahead of the others** in Smart Search results, while **keeping the relevance ranking**.
 
 Smart Search sorts results by a relevance score: the sum of the weights of the matching terms. Right after an article is indexed, this plugin multiplies the weight of each of its terms by a boost factor, so a featured article's score is multiplied by the same factor. As a result:
 
