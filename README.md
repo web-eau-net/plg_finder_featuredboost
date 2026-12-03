@@ -22,6 +22,8 @@ Nothing else changes: articles, the core Smart Search plugins and the search que
 3. Enable **Smart Search - Featured Boost** in **System → Plugins**.
 4. Go to **Components → Smart Search** and click **Index**.
 
+If your website uses a persistent cache (Redis, Memcached…), clear it in **System → Clear Cache** before indexing: otherwise Joomla may keep loading its old list of plugins, without this one, and the boost is silently not applied.
+
 Updates are then offered through the standard Joomla updater.
 
 ## Options
