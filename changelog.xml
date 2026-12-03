@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+    <changelog>
+        <element>featuredboost</element>
+        <type>plugin</type>
+        <version>1.0.0</version>
+        <addition>
+            <item>Featured articles are ranked ahead of the others in Smart Search results, while keeping the relevance ranking.</item>
+            <item>Adjustable boost factor and optional restriction to selected categories.</item>
+            <item>Joomla 4.4, 5 and 6 support; English and French language files.</item>
+        </addition>
+    </changelog>
+</changelogs>
